@@ -1,5 +1,7 @@
 🛡️ SafeSQL — Text-to-SQL AI Agent with Guardrails
-<img width="147" height="20" alt="image" src="https://github.com/user-attachments/assets/7d3582b6-20ab-4663-9a08-7670d224916e" />
+
+LIVE
+https://safesql-agent-nzn45sszfr6oarhny9mtaj.streamlit.app/
 
 
 Live App
